@@ -1,0 +1,6 @@
+{
+  "name": "مبادرة سند",
+  "description": "المنصة الرقمية الشاملة لمبادرة سند - سند لكل يتيم. منصة إنسانية ومعرفية وإدارية لرعاية الأيتام، إدارة المشاريع، المكتبة الرقمية، وبرامج التطوع والشراكات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
